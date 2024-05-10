@@ -15,7 +15,7 @@ Edit linux/CMakeList.txt
 
 ```
   s.source_files     = 'Classes/**/*'
-  s.vendored_libraries = '*.dylib'
+  s.vendored_libraries = '*.so'
 ```
 
 Edit Windows/CMakeList.txt
