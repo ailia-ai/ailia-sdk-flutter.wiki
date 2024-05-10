@@ -14,8 +14,10 @@ flutter create --template=plugin --platform=android,ios,linux,windows,macos aili
 Edit linux/CMakeList.txt
 
 ```
-  s.source_files     = 'Classes/**/*'
-  s.vendored_libraries = 'x64/*.so'
+set(ailia_bundled_libraries
+  "x64/*.so"
+  PARENT_SCOPE
+)
 ```
 
 Edit Windows/CMakeList.txt
