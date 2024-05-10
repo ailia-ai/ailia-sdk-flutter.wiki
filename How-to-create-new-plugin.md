@@ -42,3 +42,7 @@ Edit iOS/ailia.podspec
   s.source_files = 'Classes/**/*'
   s.vendored_libraries = '*.a'
 ```
+
+# Point
+
+windows/x64はwindows/.gitignoreに追加されているので、git add -fする必要がある。
