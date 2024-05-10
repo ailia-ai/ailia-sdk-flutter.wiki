@@ -1,6 +1,7 @@
 # Create new plugin
 
 ```
+export PATH=$PATH:/Users/kyakuno/flutter_arm64/bin
 flutter create --template=plugin --platform=android,ios,linux,windows,macos ailia
 ```
 
