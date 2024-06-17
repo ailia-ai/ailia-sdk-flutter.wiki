@@ -23,7 +23,7 @@ set(ailia_bundled_libraries
 Edit Windows/CMakeList.txt
 
 ```
-set(ailia_audio_bundled_libraries
+set(ailia_bundled_libraries
   "x64/ailia.dll"
   PARENT_SCOPE
 )
