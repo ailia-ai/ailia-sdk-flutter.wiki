@@ -46,6 +46,14 @@ Edit iOS/ailia.podspec
 
 s.librariesを追加していないと、.aがリンクされない。
 
+# Add frameworks
+
+MetalPerformanceShadersを自動的にリンクしたい場合、下記のように記述します。
+
+```
+  s.framework = ["Accelerate", "MetalPerformanceShaders"]
+```
+
 # Point
 
 windows/x64はwindows/.gitignoreに追加されているので、git add -fする必要がある。
