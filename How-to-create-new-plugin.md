@@ -41,7 +41,10 @@ Edit iOS/ailia.podspec
 ```
   s.source_files = 'Classes/**/*'
   s.vendored_libraries = '*.a'
+  s.libraries = "ailia"
 ```
+
+s.librariesを追加していないと、.aがリンクされない。
 
 # Point
 
