@@ -15,7 +15,7 @@ Edit linux/CMakeList.txt
 
 ```
 set(ailia_bundled_libraries
-  "x64/libailia.so"
+  "${CMAKE_CURRENT_SOURCE_DIR}/x64/libailia.so"
   PARENT_SCOPE
 )
 ```
@@ -24,7 +24,7 @@ Edit Windows/CMakeList.txt
 
 ```
 set(ailia_bundled_libraries
-  "x64/ailia.dll"
+  "${CMAKE_CURRENT_SOURCE_DIR}/x64/ailia.dll"
   PARENT_SCOPE
 )
 ```
