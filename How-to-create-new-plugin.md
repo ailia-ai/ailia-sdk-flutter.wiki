@@ -58,7 +58,7 @@ MetalPerformanceShadersを自動的にリンクしたい場合、下記のよう
   s.framework = ["Accelerate", "MetalPerformanceShaders"]
 ```
 
-# Point
+# Windows dll
 
 windows/x64はwindows/.gitignoreに追加されているので、git add -fする必要がある。
 
