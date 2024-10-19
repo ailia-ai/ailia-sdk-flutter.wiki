@@ -61,3 +61,9 @@ MetalPerformanceShadersを自動的にリンクしたい場合、下記のよう
 # Point
 
 windows/x64はwindows/.gitignoreに追加されているので、git add -fする必要がある。
+
+# Create document
+
+```
+dart doc
+```
